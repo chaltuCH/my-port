@@ -92,9 +92,10 @@
             <div class="cont1">
                 <p>Contact us at:
                     <br>tell:
-                    <a href="tel: +251956483116"> +251956483116</a>   
+                    <a href="tel: +251956483116"> +251956483116</a>
                     <br>Email:
                     <a href="mailto:info@caltutula.com">info@caltutula.com</a>
+                </p>
             </div>
             <div>
                 <p>Follow us on social media!</p>

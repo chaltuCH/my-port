@@ -39,7 +39,9 @@
                 <ul>
                     <li>Phone: <a href="tel: +251956483116"> +251956483116</a></li>
                     <li>Email: <a href="mailto:info@caltutula.com">info@caltutula.com</a></li>
+                </ul>
             </div>
+
             
                  
     
@@ -86,7 +88,8 @@
                     <a href="tel: +251956483116"> +251956483116</a>   
                     <br>Email:
                     <a href="mailto:info@caltutula.com">info@caltutula.com</a>
-            </div>
+                    </p>
+                </div>
             <div>
                 <p>Follow us on social media!</p>
                 <a href="#">Facebook</a> |

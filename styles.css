@@ -68,7 +68,7 @@ body{
     padding-left: 20px;
     font-size: large;
     font-family: 'Courier New', Courier, monospace;
-    font-weight: 700 bold;
+    font-weight: 700;
 }
 .pa3{
     display: flex;
@@ -84,7 +84,7 @@ body{
     padding-left: 20px;
     font-size: large;
     font-family: 'Courier New', Courier, monospace;
-    font-weight: 700 bold;
+    font-weight: 700;
 }
 
 .pag1{
@@ -118,7 +118,7 @@ body{
     margin-bottom: 20px;
     font-size: xx-large;
     font-family: 'Courier New', Courier, monospace;
-    font-weight: 700 bold;
+    font-weight: 700;
     margin-right: 10px;
 }
 
@@ -140,7 +140,7 @@ body{
     margin-bottom: 20px;
     font-size: xx-large;
     font-family: 'Courier New', Courier, monospace;
-    font-weight: 700 bold;
+    font-weight: 700;
     margin-right: 10px;
 }
 
@@ -213,7 +213,7 @@ form{
     margin-bottom: 20px;
     font-size: xx-large;
     font-family: 'Courier New', Courier, monospace;
-    font-weight: 700 bold;
+    font-weight: 700;
     margin-right: 20px;
 }
 .page3{
@@ -235,7 +235,7 @@ form{
     margin-bottom: 20px;
     font-size: xx-large;
     font-family: 'Courier New', Courier, monospace;
-    font-weight: 700 bold;
+    font-weight: 700;
     margin-right: 30px;
 }
 .page4{
@@ -256,7 +256,7 @@ form{
     margin-bottom: 20px;
     font-size: xx-large;
     font-family: 'Courier New', Courier, monospace;
-    font-weight: 700 bold;
+    font-weight: 700;
     margin-right: 40px;
 }
 .skills ul{
@@ -264,14 +264,14 @@ form{
     padding-left: 20px;
     font-size: large;
     font-family: 'Courier New', Courier, monospace;
-    font-weight: 700 bold;
+    font-weight: 700;
 }
 
 footer{
     background-color: #35424a;
     color: #ffffff;
     text-align: center;
-    padding: 0px 10;
+    padding: 0px 10px;
   
     width: 100%;
     bottom: 0;
