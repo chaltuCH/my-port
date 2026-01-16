@@ -1,0 +1,321 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+.header{
+    background-color: #35424a;
+    color: #ffffff;
+    padding: 20px 0;
+    display: flex;
+    
+}
+.nav1{
+    padding-top: 25px;
+    padding-left: 230px;
+    display: flex;
+    justify-content: end;
+    gap: 20px;
+    font-size: 18px;
+    margin-left: 100px;
+}
+.nav1 a{
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 20px;
+}
+
+
+.nav1 a:hover{
+    background-color: #e8491d;
+    border-radius: 5px;
+}
+/* Main content styles */
+.pa1{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px;
+    background-color: #ffffff;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+
+
+
+.n1{
+    padding: 25px;
+    margin: 0px;
+
+
+}
+.pa2{
+    display: flex;
+    justify-content: start;
+   
+    padding-inline: 10px;
+    padding-top: 10px;
+    background-color: #ffffff;
+    margin: 20px;
+    border-radius: 10px;  
+    color: black;  
+}
+
+.pa2 ul{
+    list-style-type: square;
+    padding-left: 20px;
+    font-size: large;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 700 bold;
+}
+.pa3{
+    display: flex;
+    justify-content: start;
+    padding-inline: 10px;
+    padding-top: 10px;
+    background-color: #ffffff;
+    margin: 20px;
+    border-radius: 10px;    
+}
+.pa3 ul{
+    list-style-type: square;
+    padding-left: 20px;
+    font-size: large;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 700 bold;
+}
+
+.pag1{
+     background-image: url(image2.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    color: whitesmoke;
+   padding-top: 150px;
+   padding-inline: 50px;
+    font-size: larger;
+    padding-bottom: 10px;
+    text-align: center;
+}
+.pag2{
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+    padding-inline: 25px;
+    background-color: #ffffff;
+    margin: 20px;
+
+    border-radius: 10px;
+    font-size: large;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 500;
+}
+.pag2 h2{
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: xx-large;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 700 bold;
+    margin-right: 10px;
+}
+
+.pag3{
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+    padding-inline: 25px;
+    background-color: #ffffff;
+    margin: 20px;
+
+    border-radius: 10px;
+    font-size: large;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 500;
+}
+.pag3 h2{
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: xx-large;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 700 bold;
+    margin-right: 10px;
+}
+
+/* contact styles */
+.con1{
+    background-image: url(image2.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    color: whitesmoke;
+   padding-top: 150px;
+   padding-inline: 50px;
+    font-size: larger;
+    padding-bottom: 10px;
+    text-align: center;
+}
+.con2{
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+    padding-inline: 25px;
+    background-color: #ffffff;
+    margin: 20px;
+
+    border-radius: 10px;
+    font-size: large;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 500;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    margin: 0 auto;
+    padding: 15px;
+
+}
+
+
+/* skills styles */
+.page1{
+    background-image: url(image2.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    color: whitesmoke;
+   padding-top: 150px;
+   padding-inline: 50px;
+    font-size: larger;
+    padding-bottom: 10px;
+    text-align: center;
+}
+.page2{
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+    padding-inline: 25px;
+    background-color: #ffffff;
+    margin: 20px;
+
+    border-radius: 10px;
+    font-size: large;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 500;
+}
+.page2 h2{
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: xx-large;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 700 bold;
+    margin-right: 20px;
+}
+.page3{
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+    padding-inline: 25px;
+    background-color: #ffffff;
+    margin: 20px;
+
+    border-radius: 10px;
+    font-size: large;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 500;
+}
+
+.page3 h2{
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: xx-large;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 700 bold;
+    margin-right: 30px;
+}
+.page4{
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+    padding-inline: 25px;
+    background-color: #ffffff;
+    margin: 20px;
+
+    border-radius: 10px;
+    font-size: large;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 500;
+}
+.page4 h2{
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: xx-large;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 700 bold;
+    margin-right: 40px;
+}
+.skills ul{
+    list-style-type: square;
+    padding-left: 20px;
+    font-size: large;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 700 bold;
+}
+
+footer{
+    background-color: #35424a;
+    color: #ffffff;
+    text-align: center;
+    padding: 0px 10;
+  
+    width: 100%;
+    bottom: 0;
+}
+.fotr1{
+    font-size: 14px;
+    margin: 5px 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;  
+
+}
+.fotr1 nav{
+    text-align: left;
+    color: #ffffff;
+    text-decoration: none;
+
+    padding-top: 10px;
+    margin-top: 10px;
+    display:block;
+    padding-inline: 20px;
+
+}
+
+.cont1{
+   
+    margin-top: 10px;
+    display:block;
+    padding-inline: 20px;
+}
+.fotr1 a{
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 16px;
+}
+.fotr1 a:hover{
+    text-decoration: underline;
+
+}
+.fotr1 a{
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 18px;
+    padding: 15px;
+}
